@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/depguard-x402",
-  "description": "AI slopsquatting, OSV.dev CVE, typosquatting & copyleft license supply-chain scanner for npm & PyPI + x402 Base USDC.",
+  "description": "AI slopsquatting, OSV.dev CVE, typosquatting & license audit for npm/PyPI + x402.",
   "version": "1.0.0",
   "websiteUrl": "https://depguard.psyverse.fun",
   "repository": {
