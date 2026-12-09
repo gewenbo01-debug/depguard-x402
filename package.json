@@ -1,0 +1,29 @@
+{
+  "name": "depguard-x402",
+  "version": "1.0.0",
+  "description": "AI Slopsquatting, OSV.dev CVE, Typosquatting & Copyleft License Supply-Chain Scanner for npm & PyPI (Shareable Reports, SVG Badges, CLI, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "depguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "slopsquatting",
+    "supply-chain-security",
+    "osv-scanner",
+    "npm-security",
+    "pypi-security",
+    "license-compliance",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
