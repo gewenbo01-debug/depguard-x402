@@ -1,5 +1,7 @@
 # DepGuard x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-depguard-x402-56eab1aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-depguard-x402-56eab1aa)
+
 **AI Slopsquatting, OSV.dev CVE, Typosquatting & Copyleft License Supply-Chain Scanner** for `package.json` and `requirements.txt`.
 
 - **Live Web Scanner & Badges:** [depguard.psyverse.fun](https://depguard.psyverse.fun)
